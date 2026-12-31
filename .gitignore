@@ -1,0 +1,6 @@
+_pycache_/
+*.pyc
+data/
+.venv/
+.DS_Store
+labels_*.csv
